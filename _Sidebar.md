@@ -2,10 +2,10 @@
 [[ストレージシステム|Storage System]]
 
 ## インターフェース
-[[コンソール|Interfaces-Console]]
+[[コンソール|Console Interface]]
 
-[[ファイルシステム|Interfaces-FileSystem]]
+[[ファイルシステム|FileSystem Interface]]
 
-[[システム関数|Interfaces-SysFunc]]
+[[システム関数|SysFunc Interface]]
 
-[[システムUI|Interfaces-SystemUI]]
+[[システムUI|SystemUI Interface]]
